@@ -1,0 +1,15 @@
+streamlit>=1.20.0
+pandas>=1.4.0
+numpy>=1.22.0
+scikit-learn>=1.1.0
+joblib>=1.2.0
+matplotlib>=3.5.0
+graphviz>=0.20.1
+altair>=4.2.0
+
+# Observações:
+# - O pacote `graphviz` é a interface Python; para renderizar os gráficos (dot) é
+#   necessário também instalar o binário do Graphviz no sistema (ex.: choco install graphviz
+#   ou baixar em https://graphviz.org/download/).
+# - Se quiser versões exatas ou um ambiente reproduzível, eu posso pinnear as versões
+#   com `pip freeze` depois de um `pip install` em um ambiente virtual.

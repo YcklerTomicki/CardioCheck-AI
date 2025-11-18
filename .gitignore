@@ -1,0 +1,12 @@
+# Ignorar ambiente virtual
+venv/
+.env
+.vscode/
+
+# Ignorar arquivos compilados do Python
+__pycache__/
+*.pyc
+
+# Ignorar dados sensíveis ou muito grandes (opcional)
+# Se seus .pkl forem maiores que 100MB, o GitHub vai bloquear.
+# Se forem pequenos, pode deixar subir.
